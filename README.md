@@ -2,7 +2,7 @@
 
 ML enthusiast since 2020 :)
 
-MTS @ Fireworks AI 
+Incoming MTS @ Fireworks AI 
 
 [![Open Source Love](https://badges.frapsoft.com/os/v3/open-source.png?v=103)](https://github.com/ellerbrock/open-source-badges/)
 
